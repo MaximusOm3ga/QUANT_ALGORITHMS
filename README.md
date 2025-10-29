@@ -1,5 +1,5 @@
-# QUANT_ALGORITHMS
-Using mathematical concepts to turn a profit in the stock market
+# QUANT ALGORITHMS
+## Using mathematical concepts to turn a profit in the stock market
 
 
 This is a simple mathematical algorithm that uses z scores of the past 20 ticks from the current tick and the current tick as well as the maximum volume from the past ticks to compare to the current tick volume
